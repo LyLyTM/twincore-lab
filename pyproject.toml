@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "twincore-lab"
+version = "0.1.0"
+description = "Toy simulation of bit-exact heterogeneous CPU-GPU MoE serving: reduction-order logit flips, trajectory divergence, prefix-cache invalidation and margin gates (arXiv:2612.28716)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["twincore_lab"]
